@@ -6,7 +6,7 @@ fisher install kuraga0/cpu.fish
 ```
 ### Or without
 ``` powershell
-git clone https://github.com/kuraga0/cpu.fish /tmp/cpu.fish
+git clone --depth 1 https://github.com/kuraga0/cpu.fish /tmp/cpu.fish
 mv /tmp/cpu.fish/completions/* $fish_complete_path[1]
 mv /tmp/cpu.fish/functions/* $fish_function_path[1]
 ```
